@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECHFIL '26 Registration</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="test_registration.js"></script>
+    <script src="merged_server.js"></script>
+    <!-- <script  src="index.js"></script>
+    <script src="server.js"></script> -->
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hero">
+  <img src="images/ams_logo-removebg-preview.png" class="logo" alt="College Logo">
+  <h1>MECHFIL '26</h1>
+  <h2 class="hero-title">Registration Portal</h2>
+  <p>Register for Cultural Events</p>
+  <span class="date">📅 21 & 22 May 2026</span>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">← Back to Home</a>
+  <a href="#events">Events</a>
+  <a href="#registration">Register</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- EVENT DETAILS -->
+<section id="events" class="events-section section">
+    <h2>🎭 Event Categories</h2>
+    <p class="section-description">Discover the exciting events awaiting you at MECHFIL '26</p>
+
+    <div class="events-grid">
+        <!-- Dance & Music Events -->
+        <div class="event-category-card">
+            <div class="category-header">
+                <h3>🎵 Dance & Music</h3>
+                <div class="category-icon">🕺</div>
+            </div>
+            <div class="event-list">
+                <div class="event-item" data-event="dance">
+                    <h4>Dance to Tune</h4>
+                    <p>Showcase your dance moves to trending music beats</p>
+                    <span class="event-type">Solo/Group</span>
+                </div>
+                <div class="event-item" data-event="bands">
+                    <h4>Battle of Bands</h4>
+                    <p>Rock the stage with your musical talent</p>
+                    <span class="event-type">Team (3-8 members)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Literary Events -->
+        <div class="event-category-card">
+            <div class="category-header">
+                <h3>📚 Literary Arts</h3>
+                <div class="category-icon">🎭</div>
+            </div>
+            <div class="event-list">
+                <div class="event-item" data-event="antakshari">
+                    <h4>Antakshari</h4>
+                    <p>Musical wordplay competition</p>
+                    <span class="event-type">Team (4-6 members)</span>
+                </div>
+                <div class="event-item" data-event="adzap">
+                    <h4>Adzap</h4>
+                    <p>Creative advertisement making</p>
+                    <span class="event-type">Team (3-5 members)</span>
+                </div>
+                <div class="event-item" data-event="debate">
+                    <h4>Flip Debate</h4>
+                    <p>Switch sides mid-debate challenge</p>
+                    <span class="event-type">Team (2-4 members)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Events -->
+        <div class="event-category-card">
+            <div class="category-header">
+                <h3>🎪 Performance Arts</h3>
+                <div class="category-icon">🎪</div>
+            </div>
+            <div class="event-list">
+                <div class="event-item" data-event="mono">
+                    <h4>Mono Acting</h4>
+                    <p>Solo theatrical performance</p>
+                    <span class="event-type">Solo</span>
+                </div>
+                <div class="event-item" data-event="mime">
+                    <h4>Mime</h4>
+                    <p>Silent storytelling through gestures</p>
+                    <span class="event-type">Team (2-6 members)</span>
+                </div>
+                <div class="event-item" data-event="fame">
+                    <h4>60s to Fame</h4>
+                    <p>Minute-long fame showcase</p>
+                    <span class="event-type">Solo/Group</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Creative Events -->
+        <div class="event-category-card">
+            <div class="category-header">
+                <h3>🎨 Creative & Fun</h3>
+                <div class="category-icon">🎨</div>
+            </div>
+            <div class="event-list">
+                <div class="event-item" data-event="surfing">
+                    <h4>Channel Surfing</h4>
+                    <p>TV channel parody acts</p>
+                    <span class="event-type">Team (4-8 members)</span>
+                </div>
+                <div class="event-item" data-event="shipwreck">
+                    <h4>Shipwreck</h4>
+                    <p>Survival scenario storytelling</p>
+                    <span class="event-type">Solo</span>
+                </div>
+                <div class="event-item" data-event="waste">
+                    <h4>Form from Waste</h4>
+                    <p>Creative art from recycled materials</p>
+                    <span class="event-type">Team (2-4 members)</span>
+                </div>
+                <div class="event-item" data-event="block">
+                    <h4>Block and Tackle</h4>
+                    <p>Engineering challenge with blocks</p>
+                    <span class="event-type">Team (2-4 members)</span>
+                </div>
+                <div class="event-item" data-event="marketing">
+                    <h4>Illogical Marketing</h4>
+                    <p>Humorous product marketing</p>
+                    <span class="event-type">Team (3-5 members)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="registration-cta">
+        <h3>Ready to Participate?</h3>
+        <p>Fill out the registration form below to join the cultural extravaganza!</p>
+        <a href="#registration" class="btn btn-primary">Register Now →</a>
+    </div>
+</section>
+
+<!-- REGISTRATION FORM -->
+<section id="registration" class="registration-section section">
+    <h2>🎫 Event Registration</h2>
+
+    <div class="registration-form">
+        <div class="form-header">
+            <h3>Join MECHFIL '26</h3>
+            <p>Fill in your details to participate in our cultural extravaganza</p>
+        </div>
+
+        <form id="registrationForm">
+            <!-- Personal Details -->
+            <div class="form-section">
+                <h4>👤 Personal Information</h4>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email ID *</label>
+                        <input type="email" id="email" placeholder="your.email@college.edu" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="9876543210" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" required>
+                            <option value="">Select Department</option>
+                            <option value="cse">Computer Science & Engineering</option>
+                            <option value="it">Information Technology</option>
+                            <option value="mech">Mechanical Engineering</option>
+                            <option value="civil">Civil Engineering</option>
+                            <option value="aids">Artificial Intelligence & Data Science</option>
+                            <option value="aiml">AI & Machine Learning</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="year">Year of Study *</label>
+                        <select id="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">1st Year</option>
+                            <option value="2">2nd Year</option>
+                            <option value="3">3rd Year</option>
+                            <option value="4">4th Year</option>
+                        </select>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- Event Details -->
+            <div class="form-section">
+                <h4>🎭 Event Participation</h4>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="event">Select Event *</label>
+                        <select id="event" required>
+                            <option value="">Choose an event to participate</option>
+                            <option value="dance">🟨 Dance to Tune</option>
+                            <option value="bands">🟨 Battle of Bands</option>
+                            <option value="antakshari">🟨 Antakshari</option>
+                            <option value="adzap">🟨 Adzap</option>
+                            <option value="surfing">🟨 Channel Surfing</option>
+                            <option value="mono">🟨 Mono Acting</option>
+                            <option value="mime">🟨 Mime</option>
+                            <option value="shipwreck">🟨 Shipwreck</option>
+                            <option value="block">🟨 Block and Tackle</option>
+                            <option value="marketing">🟨 Illogical Marketing</option>
+                            <option value="fame">🟨 60s to Fame</option>
+                            <option value="waste">🟨 Form from Waste</option>
+                            <option value="debate">🟨 Flip Debate</option>
+                        </select>
+                    </div>
+
+                    <!-- Team/Band Details (shown conditionally) -->
+                    <div class="form-group full-width" id="bandSection" style="display: none;">
+                        <label for="bandName">Band/Team Name</label>
+                        <input type="text" id="bandName" placeholder="Enter your band or team name">
+                    </div>
+
+                    <div class="form-group full-width" id="participantSection">
+                        <label for="participants">Team Members/Band Participants</label>
+                        <textarea id="participants" placeholder="Enter all participant names (one per line or comma separated)&#10;Example: John Doe, Jane Smith, Bob Johnson" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Information -->
+            <div class="form-section">
+                <h4>📝 Additional Information</h4>
+                <div class="form-group full-width">
+                    <label for="experience">Previous Experience</label>
+                    <textarea id="experience" placeholder="Tell us about your previous performance experience, if any" rows="2"></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="requirements">Special Requirements</label>
+                    <textarea id="requirements" placeholder="Any special requirements, equipment needed, or additional information" rows="2"></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" required>
+                        <span class="checkmark"></span>
+                        I agree to the event rules and guidelines *
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                    <span class="btn-text">Register Now</span>
+                    <span class="btn-loading" style="display: none;">Registering...</span>
+                </button>
+                <button type="reset" class="btn btn-secondary">Reset Form</button>
+            </div>
+        </form>
+
+        <!-- Registration Guidelines -->
+        <div class="registration-info">
+            <h4>📋 Important Guidelines</h4>
+            <ul>
+                <li>All fields marked with * are mandatory</li>
+                <li>One participant can register for multiple events</li>
+                <li>Team events require minimum participants as specified</li>
+                <li>Registration confirmation will be sent to your email</li>
+                <li>Participants must bring valid college ID on event day</li>
+                <li>Late registrations may not be accepted</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section section">
+    <h2>Contact Information</h2>
+    <div class="contact-content">
+        <div class="contact-card">
+            <h3>📞 Event Coordinators</h3>
+            <p><strong>Dr. A. Mohamed Sikkandar</strong><br>Festival Director<br>Principal, AMSCE</p>
+            <p><strong>John Doe</strong><br>Student Coordinator<br>+91 98765 43210</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>📧 Email & Address</h3>
+            <p><strong>Email:</strong> mechfil@amscollege.edu</p>
+            <p><strong>Address:</strong><br>Aalim Muhammed Salegh College of Engineering<br>Chennai – 600055, Tamil Nadu</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>📅 Event Schedule</h3>
+            <p><strong>Dates:</strong> 21 & 22 May 2026</p>
+            <p><strong>Venue:</strong> College Auditorium & Grounds</p>
+            <p><strong>Registration Deadline:</strong> 15 May 2026</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 MECHFIL | Aalim Muhammed Salegh College of Engineering</p>
+    <p>All rights reserved. Cultural Fest 2026</p>
+</footer>
+
+<!-- EVENT DETAILS MODAL -->
+<div id="eventModal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle">Event Details</h2>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="event-info-grid">
+                <div class="info-section">
+                    <h3>📋 Event Overview</h3>
+                    <p id="modalDescription">Event description will appear here.</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>👥 Participants</h3>
+                    <p id="modalParticipants">Participant information will appear here.</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>⏱️ Duration</h3>
+                    <p id="modalDuration">Duration information will appear here.</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>📜 Rules & Guidelines</h3>
+                    <div id="modalRules">Rules will appear here.</div>
+                </div>
+
+                <div class="info-section">
+                    <h3>🎯 What You'll Do</h3>
+                    <p id="modalActivities">Activity details will appear here.</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>🏆 Judging Criteria</h3>
+                    <div id="modalJudging">Judging criteria will appear here.</div>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn btn-primary" onclick="closeModal()">Close</button>
+                <a href="#registration" class="btn btn-secondary" onclick="closeModal()">Register Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Event details data
+const eventDetails = {
+    dance: {
+        title: "Dance to Tune",
+        overview: "Showcase your dance moves to trending music beats and captivate the audience with your rhythm and energy!",
+        participants: "Solo or Group (2-6 participants)",
+        duration: "3-4 minutes per performance",
+        activities: "Participants will perform dance routines set to popular music tracks. Judges will evaluate creativity, synchronization, energy, and stage presence.",
+        rules: [
+            "Music must be from trending songs or popular tracks",
+            "Props are allowed but must be safe and non-obstructive",
+            "Time limit: 3-4 minutes (including setup)",
+            "No offensive or inappropriate content",
+            "Original choreography preferred but covers allowed"
+        ],
+        judging: [
+            "Creativity and originality (30%)",
+            "Dance technique and synchronization (30%)",
+            "Stage presence and energy (20%)",
+            "Overall impact and entertainment value (20%)"
+        ]
+    },
+    bands: {
+        title: "Battle of Bands",
+        overview: "Rock the stage with your musical talent and compete against other bands in an epic musical showdown!",
+        participants: "Team (3-8 members)",
+        duration: "8-10 minutes per performance",
+        activities: "Bands will perform 2-3 original songs or covers. Each band gets stage time to showcase their musical abilities, instruments, and performance skills.",
+        rules: [
+            "Minimum 3 members, maximum 8 members per band",
+            "At least one original song required",
+            "Time limit: 8-10 minutes total performance",
+            "All instruments must be acoustic or properly amplified",
+            "Band name and member details must be provided",
+            "No offensive lyrics or inappropriate content"
+        ],
+        judging: [
+            "Musical proficiency and skill (35%)",
+            "Originality and creativity (25%)",
+            "Stage performance and energy (20%)",
+            "Overall musical quality (20%)"
+        ]
+    },
+    antakshari: {
+        title: "Antakshari",
+        overview: "A musical wordplay competition where teams compete by singing songs that start with the last letter of the previous song!",
+        participants: "Team (4-6 members)",
+        duration: "15-20 minutes per round",
+        activities: "Teams take turns singing songs where each song must begin with the letter that the previous song ended with. Teams earn points for correct songs and forfeit turns for mistakes.",
+        rules: [
+            "4-6 members per team",
+            "Songs must be in Hindi, English, or Tamil",
+            "Time limit: 30 seconds per song selection",
+            "No repetition of songs within the round",
+            "Clean and appropriate song choices only",
+            "Team captain manages song selection"
+        ],
+        judging: [
+            "Speed and accuracy (40%)",
+            "Team coordination (30%)",
+            "Entertainment value (20%)",
+            "Sportsmanship (10%)"
+        ]
+    },
+    adzap: {
+        title: "Adzap",
+        overview: "Create hilarious and creative advertisements for absurd products in this marketing madness competition!",
+        participants: "Team (3-5 members)",
+        duration: "4-5 minutes per presentation",
+        activities: "Teams are given ridiculous or impossible products to advertise. They must create funny, creative commercials using props, acting, and marketing techniques within a time limit.",
+        rules: [
+            "3-5 members per team",
+            "Preparation time: 10 minutes",
+            "Presentation time: 4-5 minutes",
+            "Props allowed but must be safe",
+            "Products will be assigned randomly",
+            "No offensive or inappropriate content"
+        ],
+        judging: [
+            "Creativity and originality (35%)",
+            "Humor and entertainment value (30%)",
+            "Marketing technique application (20%)",
+            "Team coordination and timing (15%)"
+        ]
+    },
+    surfing: {
+        title: "Channel Surfing",
+        overview: "Create hilarious parodies of TV channels and shows in this comedy television special!",
+        participants: "Team (4-8 members)",
+        duration: "6-8 minutes per performance",
+        activities: "Teams create short sketches parodying popular TV channels, news broadcasts, commercials, and shows. Multiple channel 'surfs' must be included in the performance.",
+        rules: [
+            "4-8 members per team",
+            "At least 3 different 'channels' required",
+            "Time limit: 6-8 minutes",
+            "Props and costumes encouraged",
+            "Clean, family-friendly content only",
+            "Original content preferred"
+        ],
+        judging: [
+            "Comedy and humor quality (35%)",
+            "Creativity and originality (30%)",
+            "Acting and performance (20%)",
+            "Technical execution (15%)"
+        ]
+    },
+    mono: {
+        title: "Mono Acting",
+        overview: "Deliver a powerful solo theatrical performance showcasing your acting skills and emotional range!",
+        participants: "Solo",
+        duration: "3-5 minutes per performance",
+        activities: "Participants perform a monologue or short scene, bringing characters to life through voice, gesture, and emotional expression. Props are minimal or optional.",
+        rules: [
+            "Solo performance only",
+            "Time limit: 3-5 minutes",
+            "Props limited to essential items only",
+            "Script must be appropriate and clean",
+            "Original content or published works allowed",
+            "No offensive language or themes"
+        ],
+        judging: [
+            "Emotional expression and depth (30%)",
+            "Voice modulation and clarity (25%)",
+            "Character development (25%)",
+            "Stage presence and confidence (20%)"
+        ]
+    },
+    mime: {
+        title: "Mime",
+        overview: "Tell stories without words through the art of silent theater and expressive body language!",
+        participants: "Team (2-6 members)",
+        duration: "4-6 minutes per performance",
+        activities: "Performers use only body language, facial expressions, and gestures to tell a story or convey emotions. No spoken words, sounds, or props allowed.",
+        rules: [
+            "2-6 members per team",
+            "No spoken words or vocal sounds",
+            "No props or external items",
+            "Time limit: 4-6 minutes",
+            "White face paint and simple costumes allowed",
+            "Story must be clear and understandable"
+        ],
+        judging: [
+            "Expressiveness and clarity (35%)",
+            "Creativity and originality (30%)",
+            "Team coordination (20%)",
+            "Technical skill and timing (15%)"
+        ]
+    },
+    fame: {
+        title: "60s to Fame",
+        overview: "Showcase your path to fame in exactly 60 seconds of pure entertainment!",
+        participants: "Solo/Group",
+        duration: "Exactly 60 seconds",
+        activities: "Participants have precisely 60 seconds to perform any act that demonstrates their journey to fame. Can be singing, dancing, comedy, magic, or any entertaining performance.",
+        rules: [
+            "Solo or small group (2-4 people)",
+            "Exactly 60 seconds (strict timing)",
+            "Any form of entertainment allowed",
+            "No offensive or inappropriate content",
+            "Props allowed but setup time counts",
+            "Must include 'fame' theme in performance"
+        ],
+        judging: [
+            "Entertainment value (40%)",
+            "Creativity and theme execution (30%)",
+            "Timing and precision (20%)",
+            "Overall impact (10%)"
+        ]
+    },
+    waste: {
+        title: "Form from Waste",
+        overview: "Transform recycled materials into beautiful art pieces showcasing creativity and environmental consciousness!",
+        participants: "Team (2-4 members)",
+        duration: "10 minutes preparation + 3 minutes presentation",
+        activities: "Teams are given recycled waste materials and must create artistic pieces within time limits. Teams then present their creations and explain the creative process.",
+        rules: [
+            "2-4 members per team",
+            "Materials provided by organizers (waste items)",
+            "Preparation time: 10 minutes",
+            "Presentation time: 3 minutes",
+            "All materials must be used from waste",
+            "Theme will be provided or chosen by team"
+        ],
+        judging: [
+            "Creativity and artistic value (35%)",
+            "Utilization of waste materials (25%)",
+            "Technical skill and craftsmanship (20%)",
+            "Presentation and explanation (20%)"
+        ]
+    },
+    block: {
+        title: "Block and Tackle",
+        overview: "An engineering challenge where teams must build structures using blocks and tackle various obstacles!",
+        participants: "Team (2-4 members)",
+        duration: "15 minutes preparation + 5 minutes demonstration",
+        activities: "Teams must design and build structures using wooden blocks and simple connectors to solve engineering challenges and overcome obstacles.",
+        rules: [
+            "2-4 members per team",
+            "Materials: wooden blocks and connectors provided",
+            "Preparation time: 15 minutes",
+            "Demonstration time: 5 minutes",
+            "Challenge objectives will be revealed at start",
+            "Safe construction and operation required"
+        ],
+        judging: [
+            "Structural integrity and stability (30%)",
+            "Problem-solving approach (30%)",
+            "Creativity and innovation (20%)",
+            "Teamwork and efficiency (20%)"
+        ]
+    },
+    marketing: {
+        title: "Illogical Marketing",
+        overview: "Market completely illogical and absurd products using creative marketing techniques!",
+        participants: "Team (3-5 members)",
+        duration: "5 minutes preparation + 4 minutes presentation",
+        activities: "Teams receive absurd products to market and must create compelling marketing presentations using advertising techniques, demonstrations, and persuasive arguments.",
+        rules: [
+            "3-5 members per team",
+            "Preparation time: 5 minutes",
+            "Presentation time: 4 minutes",
+            "Products assigned randomly by organizers",
+            "Marketing materials must be created on spot",
+            "No electronic devices or pre-prepared materials"
+        ],
+        judging: [
+            "Creativity and humor (35%)",
+            "Marketing technique application (30%)",
+            "Persuasion and presentation skills (20%)",
+            "Team coordination (15%)"
+        ]
+    },
+    shipwreck: {
+        title: "Shipwreck",
+        overview: "Survive a shipwreck scenario using storytelling, acting, and creative problem-solving!",
+        participants: "Solo",
+        duration: "4-6 minutes per performance",
+        activities: "Participants portray survivors of a shipwreck, using monologue and physical acting to convey the survival story, challenges faced, and emotional journey.",
+        rules: [
+            "Solo performance",
+            "Time limit: 4-6 minutes",
+            "Props limited (optional)",
+            "Story must include shipwreck survival theme",
+            "Emotional depth and character development required",
+            "Clean and appropriate content"
+        ],
+        judging: [
+            "Storytelling and narrative (30%)",
+            "Emotional depth and acting (30%)",
+            "Creativity and originality (20%)",
+            "Stage presence and delivery (20%)"
+        ]
+    },
+    debate: {
+        title: "Flip Debate",
+        overview: "Defend one position, then suddenly switch to argue the complete opposite in this challenging debate format!",
+        participants: "Team (2-4 members)",
+        duration: "8-10 minutes per debate",
+        activities: "Teams debate a topic from one perspective, then must immediately switch to argue the opposite viewpoint. Tests adaptability, quick thinking, and persuasive skills.",
+        rules: [
+            "2-4 members per team",
+            "Topic provided by organizers",
+            "First round: 4 minutes per side",
+            "Second round (flip): 4 minutes per side",
+            "Preparation time: 5 minutes",
+            "No external research allowed"
+        ],
+        judging: [
+            "Adaptability and quick thinking (30%)",
+            "Persuasive arguments (25%)",
+            "Debate technique and structure (25%)",
+            "Team coordination (20%)"
+        ]
+    }
+};
+
+// Modal functionality
+function openModal(eventId) {
+    const modal = document.getElementById('eventModal');
+    const eventData = eventDetails[eventId];
+
+    if (!eventData) return;
+
+    // Populate modal content
+    document.getElementById('modalTitle').textContent = eventData.title;
+    document.getElementById('modalDescription').textContent = eventData.overview;
+    document.getElementById('modalParticipants').textContent = eventData.participants;
+    document.getElementById('modalDuration').textContent = eventData.duration;
+    document.getElementById('modalActivities').textContent = eventData.activities;
+
+    // Populate rules
+    const rulesContainer = document.getElementById('modalRules');
+    rulesContainer.innerHTML = '';
+    eventData.rules.forEach(rule => {
+        const li = document.createElement('li');
+        li.textContent = rule;
+        rulesContainer.appendChild(li);
+    });
+
+    // Populate judging criteria
+    const judgingContainer = document.getElementById('modalJudging');
+    judgingContainer.innerHTML = '';
+    eventData.judging.forEach(criterion => {
+        const li = document.createElement('li');
+        li.textContent = criterion;
+        judgingContainer.appendChild(li);
+    });
+
+    // Show modal
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+    const modal = document.getElementById('eventModal');
+    modal.classList.remove('active');
+    document.body.style.overflow = 'auto';
+}
+
+// Event listeners for modal
+document.addEventListener('DOMContentLoaded', function() {
+    // Event item click listeners
+    document.querySelectorAll('.event-item[data-event]').forEach(item => {
+        item.addEventListener('click', function() {
+            const eventId = this.getAttribute('data-event');
+            openModal(eventId);
+        });
+        // Make cursor pointer to indicate clickability
+        item.style.cursor = 'pointer';
+    });
+
+    // Modal close listeners
+    document.querySelector('.modal-close').addEventListener('click', closeModal);
+    document.getElementById('eventModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeModal();
+        }
+    });
+
+    // Escape key listener
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && document.getElementById('eventModal').classList.contains('active')) {
+            closeModal();
+        }
+    });
+});
+
+// Event selection logic
+document.getElementById('event').addEventListener('change', function() {
+    const bandSection = document.getElementById('bandSection');
+    const participantSection = document.getElementById('participantSection');
+    const participants = document.getElementById('participants');
+
+    // Team/band events that need more participant details
+    const bandEvents = ['bands', 'mime', 'waste'];
+    const teamEvents = ['bands', 'antakshari', 'adzap', 'surfing', 'mime', 'waste', 'debate'];
+
+    if (bandEvents.includes(this.value)) {
+        bandSection.style.display = 'block';
+    } else {
+        bandSection.style.display = 'none';
+    }
+
+    if (teamEvents.includes(this.value)) {
+        participants.placeholder = 'Enter all team member names (comma separated)';
+        participantSection.style.display = 'block';
+    } else {
+        participants.placeholder = 'Solo participant - enter your name';
+        participantSection.style.display = 'block';
+    }
+});
+
+// Form submission with direct Google Apps Script integration
+document.getElementById('registrationForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const submitBtn = this.querySelector('.btn-primary');
+    const btnText = submitBtn.querySelector('.btn-text');
+    const btnLoading = submitBtn.querySelector('.btn-loading');
+
+    btnText.style.display = 'none';
+    btnLoading.style.display = 'inline';
+
+    // Collect form data
+    const formDataObj = {
+        fullName: document.getElementById('fullName').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        department: document.getElementById('department').value,
+        year: document.getElementById('year').value,
+        event: document.getElementById('event').value,
+        bandName: document.getElementById('bandName').value.trim(),
+        participants: document.getElementById('participants').value.trim(),
+        experience: document.getElementById('experience').value.trim(),
+        requirements: document.getElementById('requirements').value.trim(),
+        termsAccepted: document.getElementById('terms').checked
+    };
+
+    // Validate required fields
+    if (!formDataObj.fullName || !formDataObj.email || !formDataObj.phone || !formDataObj.department ||
+        !formDataObj.year || !formDataObj.event || !formDataObj.termsAccepted) {
+        alert('Please fill in all required fields and accept the terms.');
+        btnText.style.display = 'inline';
+        btnLoading.style.display = 'none';
+        return;
+    }
+
+    // Create FormData for Google Apps Script
+    const formData = new FormData();
+    formData.append('registrationId', `MECHFIL-${Date.now().toString(36)}-${Math.random().toString(36).substring(2, 8)}`.toUpperCase());
+    formData.append('fullName', formDataObj.fullName);
+    formData.append('department', formDataObj.department);
+    formData.append('email', formDataObj.email.toLowerCase());
+    formData.append('phone', formDataObj.phone);
+    formData.append('year', formDataObj.year);
+    formData.append('event', formDataObj.event);
+    formData.append('teamMembers', `${formDataObj.bandName ? `Band: ${formDataObj.bandName} | ` : ''}Participants: ${formDataObj.participants || formDataObj.fullName}`);
+    formData.append('message', `Experience: ${formDataObj.experience} | Requirements: ${formDataObj.requirements}`);
+    formData.append('registrationDate', new Date().toISOString());
+    formData.append('status', 'pending');
+
+    try {
+        // Direct fetch to Google Apps Script with FormData
+        const response = await fetch('https://script.google.com/a/macros/aalimec.ac.in/s/AKfycbxV0kw6a41grqiKzBZ5Bh8o-_agPCPlXJh8mJ-DDTohVGu2d2x31wxJ3JSnjWsjkjIT/exec', {
+            method: 'POST',
+            body: formData,
+            redirect: 'follow'
+        });
+
+        // Check if response is successful
+        if (response.ok) {
+            const result = await response.text(); // Google Apps Script might return text
+
+            // Success message with participant details
+            const eventNames = {
+                'dance': 'Dance to Tune',
+                'bands': 'Battle of Bands',
+                'antakshari': 'Antakshari',
+                'adzap': 'Adzap',
+                'surfing': 'Channel Surfing',
+                'mono': 'Mono Acting',
+                'mime': 'Mime',
+                'shipwreck': 'Shipwreck',
+                'block': 'Block and Tackle',
+                'marketing': 'Illogical Marketing',
+                'fame': '60s to Fame',
+                'waste': 'Form from Waste',
+                'debate': 'Flip Debate'
+            };
+
+            const registrationId = `MECHFIL-${Date.now().toString(36)}-${Math.random().toString(36).substring(2, 8)}`.toUpperCase();
+
+            alert(`🎉 Registration Successful!\n\n✅ Data saved to Google Sheets automatically\n\nParticipant Details:\nName: ${formDataObj.fullName}\nEmail: ${formDataObj.email}\nPhone: ${formDataObj.phone}\nDepartment: ${formDataObj.department}\nYear: ${formDataObj.year}\nEvent: ${eventNames[formDataObj.event]}\n${formDataObj.bandName ? `Band: ${formDataObj.bandName}\n` : ''}Participants: ${formDataObj.participants || formDataObj.fullName}\n\nRegistration ID: ${registrationId}\n\nGet ready for MECHFIL '26! 👑`);
+
+            // Reset form automatically
+            this.reset();
+
+            // Reset conditional sections to initial state
+            document.getElementById('bandSection').style.display = 'none';
+            document.getElementById('participantSection').style.display = 'block';
+
+            // Reset event selection to default
+            document.getElementById('event').value = '';
+            document.getElementById('participants').placeholder = 'Enter all participant names (one per line or comma separated)';
+        } else {
+            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+        }
+
+    } catch (error) {
+        console.error('Registration error:', error);
+        // Error handling removed as requested
+    } finally {
+        btnText.style.display = 'inline';
+        btnLoading.style.display = 'none';
+    }
+});
+</script>
+
+</body>
+</html>
